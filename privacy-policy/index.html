@@ -161,12 +161,12 @@
 <a aria-label="Call Loveland Pro Plumbing" class="floating-call" href="tel:+19707086013">☎</a>
 <script>
 document.querySelectorAll('.faqacc .q').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var open = btn.getAttribute('aria-expanded') === 'true';
-    var ans = btn.nextElementSibling;
-    btn.setAttribute('aria-expanded', open ? 'false' : 'true');
-    ans.style.maxHeight = open ? null : ans.scrollHeight + 'px';
-  });
+ btn.addEventListener('click', function(){
+ var open = btn.getAttribute('aria-expanded') === 'true';
+ var ans = btn.nextElementSibling;
+ btn.setAttribute('aria-expanded', open? 'false' : 'true');
+ ans.style.maxHeight = open? null : ans.scrollHeight + 'px';
+ });
 });
 </script>
 </body></html>
