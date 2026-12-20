@@ -158,6 +158,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -214,16 +219,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(970) 708-6013</div><a class="btn" href="tel:+19707086013">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-f2" aria-labelledby="leadsmart-intake-f2-title">
 <h2 id="leadsmart-intake-f2-title">Shower valves, tub connections and leaking drains</h2>
 <p>For a shower, say if the valve or cartridge needs replacement, the diverter sticks, pressure is low or the temperature shifts. Mention a leak behind the wall or at a shower drain. For a bathtub, tell us if the faucet, drain or overflow leaks, or if this is new plumbing for a freestanding or walk-in tub. A new showerhead, rainfall fixture or thermostatic valve can change what connections need checking.</p>
 <p>Delta and Moen are examples of names on shower trim. Tell us if this is a temperature, diverter or leak issue. The brand on the outside does not establish which valve or replacement part is behind it.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+19707086013">Call (970) 708-6013</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick kick-mt">Common Reasons For A Call</div><h2 class="h2-sm">What Usually Prompts A Shower Or Tub Job</h2>
 <div class="boxgrid"><div class="sign"><h3>Cracked Or Leaking Tub</h3><p>A compromised surface or a failed drain seal letting water through.</p></div><div class="sign"><h3>Outdated Fixtures</h3><p>Valves and trim that no longer match a renovated bathroom.</p></div><div class="sign"><h3>Wanting A Walk-In Shower</h3><p>Converting a tub to a walk-in shower for easier access.</p></div><div class="sign"><h3>Low Pressure At The Showerhead</h3><p>Often a valve or supply line issue rather than the showerhead itself.</p></div></div>
