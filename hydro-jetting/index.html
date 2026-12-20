@@ -150,7 +150,13 @@
 <style id="service-hero-intake-layout">
 p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
-</head>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+@media (max-width: 600px) {
+  .service-hero-early-call { display: block; margin-block: .65rem 1rem; }
+  .service-hero-early-call > a { max-inline-size: 100%; }
+}
+</style></head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Loveland · Berthoud · Windsor · Johnstown</div><div>Open 24/7 · <a href="tel:+19707086013"><b>(970) 708-6013</b></a></div></div></div>
@@ -197,7 +203,7 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="pagehead has-bg"><img alt="Technicians operating hydro jetting equipment on a drain line" class="hero-bg" decoding="async" fetchpriority="high" height="675" src="/images/hydro-jetting.webp" width="1200"/><div class="wrap">
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Hydro Jetting</div>
-<h1>Hydro Jetting in Loveland, CO</h1>
+<h1>Hydro Jetting in Loveland, CO</h1><div class="service-hero-early-call"><a class="btn" href="tel:+19707086013">Call (970) 708-6013</a></div>
 <p class="service-hero-intake">When you call, tell us which drains keep backing up and what has already been tried.</p>
 <p>High-pressure water jetting scours the full pipe wall clean, for buildup and recurring clogs that keep coming back after regular snaking.</p>
 <div class="chips"><span class="chip">Camera inspection first</span><span class="chip">Colorado plumbers</span><span class="chip">Main line &amp; branch lines</span></div>
