@@ -149,6 +149,22 @@
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+@media (max-width: 600px) {
+  .service-hero-early-call { display: block; margin-block: .65rem 1rem; }
+  .service-hero-early-call > a { max-inline-size: 100%; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -197,11 +213,20 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Water Softener Installation &amp; Repair</div>
 <h1>Water Softener Installation &amp; Repair in Loveland, CO</h1>
+<div class="service-hero-early-call"><a class="btn" href="tel:+19707086013">Call (970) 708-6013</a></div>
+<p class="service-hero-intake">When you call, tell us what you’ve noticed in the water and whether a treatment system is already installed.</p>
 <p>Hard water spots, scale buildup, and dry skin are common across Loveland's Front Range water supply. A correctly sized softener addresses it at the source.</p>
 <div class="chips"><span class="chip">Correctly sized to your home</span><span class="chip">Colorado plumbers</span><span class="chip">Repair or new install</span></div>
 </div>
 <div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(970) 708-6013</div><a class="btn" href="tel:+19707086013">Call Now</a></div>
 </div></div>
+
+<section class="sec leadsmart-band"><div class="wrap">
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">Water softener label</h2>
+<p>Aquasure and Whirlpool are examples of softener brands. State whether you are adding a softener or asking about a unit already installed, and tell us the label if you can read it.</p>
+</section>
+</div></section>
 <section class="sec"><div class="wrap twocol">
 <div>
 <div class="kick kick-mt">Signs Of Hard Water</div><h2 class="h2-sm">What Hard Water Actually Looks Like At Home</h2>
